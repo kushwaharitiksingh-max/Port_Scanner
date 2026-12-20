@@ -23,4 +23,4 @@ This project is part of my hands-on cybersecurity and networking portfolio as a 
 Replace `<script_name>.py` and flags below with the actual filename and CLI arguments in your repository:
 
 ```bash
-python3 <script_name>.py -t <target-ip-or-lab-host> -p 1-1024
+python3 <script_name>.py 
